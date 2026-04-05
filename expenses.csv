@@ -199,4 +199,4 @@ Date,Category,Amount,Description,Sentiment
 2026-04-05 00:00:00,Shopping,158.42,Electronics,Happy 😊
 2026-04-05 00:00:00,Transport,179.8,Bus ticket,Neutral 😐
 2026-04-05 00:00:00,Transport,48.64,Train pass,Neutral 😐
-2026-04-05,Shopping,100.0,Gift for a party,Happy 😊
+2026-04-05,Food,50000.0,,Neutral 😐
