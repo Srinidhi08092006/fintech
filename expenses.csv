@@ -1,0 +1,202 @@
+Date,Category,Amount,Description,Sentiment
+2025-10-07 00:00:00,Food,7.23,Snacks,Happy 😊
+2025-10-07 00:00:00,Food,320.27,Snacks,Happy 😊
+2025-10-09 00:00:00,Shopping,244.38,New clothes,Happy 😊
+2025-10-09 00:00:00,Transport,118.57,Gas refill,Neutral 😐
+2025-10-13 00:00:00,Others,53.8,Gym membership,Happy 😊
+2025-10-13 00:00:00,Transport,340.79,Gas refill,Neutral 😐
+2025-10-15 00:00:00,Food,478.82,Snacks,Happy 😊
+2025-10-15 00:00:00,Bills,1301.7,Insurance,Sad 😔
+2025-10-16 00:00:00,Shopping,47.46,New clothes,Happy 😊
+2025-10-16 00:00:00,Others,249.57,Medical checkup,Sad 😔
+2025-10-18 00:00:00,Others,342.7,Pet supplies,Happy 😊
+2025-10-20 00:00:00,Shopping,386.74,Amazon purchase,Happy 😊
+2025-10-20 00:00:00,Shopping,463.57,Hobby supplies,Happy 😊
+2025-10-21 00:00:00,Shopping,334.93,Home decor,Happy 😊
+2025-10-21 00:00:00,Others,130.59,Pet supplies,Happy 😊
+2025-10-23 00:00:00,Transport,449.86,Train pass,Neutral 😐
+2025-10-24 00:00:00,Shopping,252.32,Home decor,Happy 😊
+2025-10-24 00:00:00,Others,101.66,Gym membership,Happy 😊
+2025-10-25 00:00:00,Transport,346.79,Parking fee,Neutral 😐
+2025-10-25 00:00:00,Food,135.83,Lunch at office,Neutral 😐
+2025-10-26 00:00:00,Food,433.32,Coffee break,Happy 😊
+2025-10-26 00:00:00,Shopping,47.97,Electronics,Happy 😊
+2025-10-26 00:00:00,Bills,983.93,Internet subscription,Sad 😔
+2025-10-28 00:00:00,Bills,998.8,Rent,Sad 😔
+2025-10-28 00:00:00,Transport,129.69,Uber ride,Neutral 😐
+2025-10-28 00:00:00,Others,320.46,Gift for friend,Happy 😊
+2025-10-31 00:00:00,Bills,561.01,Rent,Sad 😔
+2025-11-01 00:00:00,Shopping,493.94,Amazon purchase,Happy 😊
+2025-11-01 00:00:00,Shopping,135.88,Home decor,Happy 😊
+2025-11-02 00:00:00,Shopping,271.12,New clothes,Happy 😊
+2025-11-02 00:00:00,Bills,1183.37,Rent,Sad 😔
+2025-11-03 00:00:00,Transport,399.06,Bus ticket,Neutral 😐
+2025-11-04 00:00:00,Transport,492.49,Uber ride,Neutral 😐
+2025-11-04 00:00:00,Food,381.21,Snacks,Happy 😊
+2025-11-05 00:00:00,Food,345.05,Lunch at office,Neutral 😐
+2025-11-05 00:00:00,Food,300.93,Lunch at office,Neutral 😐
+2025-11-05 00:00:00,Shopping,402.25,New clothes,Happy 😊
+2025-11-06 00:00:00,Others,182.07,Pet supplies,Happy 😊
+2025-11-07 00:00:00,Food,140.16,Snacks,Happy 😊
+2025-11-07 00:00:00,Shopping,433.4,Home decor,Happy 😊
+2025-11-07 00:00:00,Food,26.06,Lunch at office,Neutral 😐
+2025-11-07 00:00:00,Food,181.11,Snacks,Happy 😊
+2025-11-08 00:00:00,Transport,389.18,Train pass,Neutral 😐
+2025-11-09 00:00:00,Shopping,256.51,Hobby supplies,Happy 😊
+2025-11-11 00:00:00,Food,420.99,Coffee break,Happy 😊
+2025-11-11 00:00:00,Shopping,13.89,Electronics,Happy 😊
+2025-11-11 00:00:00,Bills,1490.01,Insurance,Sad 😔
+2025-11-13 00:00:00,Transport,227.33,Bus ticket,Neutral 😐
+2025-11-13 00:00:00,Food,105.98,Coffee break,Happy 😊
+2025-11-15 00:00:00,Bills,758.01,Internet subscription,Sad 😔
+2025-11-15 00:00:00,Food,437.99,Snacks,Happy 😊
+2025-11-16 00:00:00,Shopping,69.13,Hobby supplies,Happy 😊
+2025-11-17 00:00:00,Others,382.68,Medical checkup,Sad 😔
+2025-11-17 00:00:00,Shopping,479.81,Amazon purchase,Happy 😊
+2025-11-17 00:00:00,Shopping,338.76,New clothes,Happy 😊
+2025-11-18 00:00:00,Shopping,72.52,Hobby supplies,Happy 😊
+2025-11-18 00:00:00,Food,409.03,Snacks,Happy 😊
+2025-11-18 00:00:00,Bills,1357.63,Electricity bill,Sad 😔
+2025-11-19 00:00:00,Bills,1107.97,Electricity bill,Sad 😔
+2025-11-20 00:00:00,Transport,7.93,Bus ticket,Neutral 😐
+2025-11-21 00:00:00,Others,433.51,Movie ticket,Happy 😊
+2025-11-21 00:00:00,Others,165.27,Gym membership,Happy 😊
+2025-11-21 00:00:00,Others,473.45,Movie ticket,Happy 😊
+2025-11-22 00:00:00,Transport,24.68,Parking fee,Neutral 😐
+2025-11-22 00:00:00,Others,379.55,Gift for friend,Happy 😊
+2025-11-22 00:00:00,Bills,809.53,Internet subscription,Sad 😔
+2025-11-22 00:00:00,Shopping,60.59,Electronics,Happy 😊
+2025-11-22 00:00:00,Others,194.79,Gift for friend,Happy 😊
+2025-11-23 00:00:00,Shopping,365.22,Amazon purchase,Happy 😊
+2025-11-25 00:00:00,Others,183.28,Gift for friend,Happy 😊
+2025-11-27 00:00:00,Transport,439.69,Uber ride,Neutral 😐
+2025-11-29 00:00:00,Others,83.37,Gym membership,Happy 😊
+2025-11-30 00:00:00,Bills,637.51,Water bill,Sad 😔
+2025-12-01 00:00:00,Food,105.09,Lunch at office,Neutral 😐
+2025-12-02 00:00:00,Others,186.87,Medical checkup,Sad 😔
+2025-12-02 00:00:00,Bills,1193.87,Water bill,Sad 😔
+2025-12-06 00:00:00,Others,115.47,Movie ticket,Happy 😊
+2025-12-06 00:00:00,Others,312.96,Medical checkup,Sad 😔
+2025-12-08 00:00:00,Others,128.74,Movie ticket,Happy 😊
+2025-12-09 00:00:00,Transport,476.47,Train pass,Neutral 😐
+2025-12-11 00:00:00,Food,457.73,Coffee break,Happy 😊
+2025-12-14 00:00:00,Bills,923.23,Rent,Sad 😔
+2025-12-15 00:00:00,Shopping,436.87,Hobby supplies,Happy 😊
+2025-12-17 00:00:00,Bills,585.3,Electricity bill,Sad 😔
+2025-12-19 00:00:00,Bills,1011.15,Insurance,Sad 😔
+2025-12-22 00:00:00,Others,422.12,Gift for friend,Happy 😊
+2025-12-23 00:00:00,Bills,523.69,Rent,Sad 😔
+2025-12-23 00:00:00,Food,127.15,Snacks,Happy 😊
+2025-12-26 00:00:00,Transport,390.8,Bus ticket,Neutral 😐
+2025-12-27 00:00:00,Transport,287.5,Uber ride,Neutral 😐
+2025-12-27 00:00:00,Food,236.8,Lunch at office,Neutral 😐
+2025-12-28 00:00:00,Others,22.58,Medical checkup,Sad 😔
+2025-12-28 00:00:00,Others,198.0,Medical checkup,Sad 😔
+2025-12-29 00:00:00,Shopping,436.88,Home decor,Happy 😊
+2025-12-30 00:00:00,Shopping,281.1,New clothes,Happy 😊
+2025-12-30 00:00:00,Food,308.04,Snacks,Happy 😊
+2025-12-31 00:00:00,Others,319.49,Gift for friend,Happy 😊
+2025-12-31 00:00:00,Bills,876.21,Electricity bill,Sad 😔
+2025-12-31 00:00:00,Food,364.35,Snacks,Happy 😊
+2026-01-02 00:00:00,Others,162.61,Medical checkup,Sad 😔
+2026-01-03 00:00:00,Transport,178.41,Uber ride,Neutral 😐
+2026-01-03 00:00:00,Bills,549.59,Water bill,Sad 😔
+2026-01-04 00:00:00,Transport,271.92,Bus ticket,Neutral 😐
+2026-01-05 00:00:00,Food,153.51,Lunch at office,Neutral 😐
+2026-01-06 00:00:00,Shopping,364.2,Hobby supplies,Happy 😊
+2026-01-07 00:00:00,Shopping,347.14,Electronics,Happy 😊
+2026-01-08 00:00:00,Bills,1382.22,Water bill,Sad 😔
+2026-01-08 00:00:00,Others,316.03,Movie ticket,Happy 😊
+2026-01-08 00:00:00,Transport,26.33,Uber ride,Neutral 😐
+2026-01-10 00:00:00,Bills,682.43,Internet subscription,Sad 😔
+2026-01-11 00:00:00,Food,421.85,Dinner at restaurant,Happy 😊
+2026-01-13 00:00:00,Food,406.06,Lunch at office,Neutral 😐
+2026-01-13 00:00:00,Others,304.54,Movie ticket,Happy 😊
+2026-01-13 00:00:00,Bills,963.93,Rent,Sad 😔
+2026-01-14 00:00:00,Food,165.14,Coffee break,Happy 😊
+2026-01-15 00:00:00,Bills,1074.94,Rent,Sad 😔
+2026-01-15 00:00:00,Food,238.9,Coffee break,Happy 😊
+2026-01-17 00:00:00,Shopping,320.0,Home decor,Happy 😊
+2026-01-21 00:00:00,Shopping,240.64,Electronics,Happy 😊
+2026-01-22 00:00:00,Transport,151.52,Bus ticket,Neutral 😐
+2026-01-24 00:00:00,Others,434.65,Pet supplies,Happy 😊
+2026-01-25 00:00:00,Food,445.03,Grocery shopping,Neutral 😐
+2026-01-27 00:00:00,Food,16.46,Lunch at office,Neutral 😐
+2026-01-27 00:00:00,Others,231.39,Pet supplies,Happy 😊
+2026-01-28 00:00:00,Shopping,197.37,Hobby supplies,Happy 😊
+2026-01-29 00:00:00,Transport,122.45,Bus ticket,Neutral 😐
+2026-01-29 00:00:00,Food,122.74,Grocery shopping,Neutral 😐
+2026-01-30 00:00:00,Transport,488.42,Uber ride,Neutral 😐
+2026-01-30 00:00:00,Food,443.94,Dinner at restaurant,Happy 😊
+2026-01-31 00:00:00,Bills,1135.78,Electricity bill,Sad 😔
+2026-02-01 00:00:00,Transport,55.77,Gas refill,Neutral 😐
+2026-02-01 00:00:00,Food,495.72,Dinner at restaurant,Happy 😊
+2026-02-02 00:00:00,Bills,668.92,Water bill,Sad 😔
+2026-02-02 00:00:00,Bills,1052.26,Electricity bill,Sad 😔
+2026-02-03 00:00:00,Others,412.62,Pet supplies,Happy 😊
+2026-02-04 00:00:00,Transport,79.24,Parking fee,Neutral 😐
+2026-02-07 00:00:00,Food,384.33,Snacks,Happy 😊
+2026-02-07 00:00:00,Shopping,308.13,Amazon purchase,Happy 😊
+2026-02-08 00:00:00,Transport,240.91,Gas refill,Neutral 😐
+2026-02-08 00:00:00,Food,427.13,Lunch at office,Neutral 😐
+2026-02-08 00:00:00,Others,28.36,Movie ticket,Happy 😊
+2026-02-09 00:00:00,Others,136.55,Pet supplies,Happy 😊
+2026-02-10 00:00:00,Bills,915.56,Electricity bill,Sad 😔
+2026-02-11 00:00:00,Shopping,425.51,Home decor,Happy 😊
+2026-02-11 00:00:00,Bills,1056.16,Water bill,Sad 😔
+2026-02-12 00:00:00,Others,260.64,Gym membership,Happy 😊
+2026-02-12 00:00:00,Others,385.91,Movie ticket,Happy 😊
+2026-02-13 00:00:00,Food,267.21,Dinner at restaurant,Happy 😊
+2026-02-14 00:00:00,Food,450.9,Grocery shopping,Neutral 😐
+2026-02-15 00:00:00,Bills,1116.19,Electricity bill,Sad 😔
+2026-02-18 00:00:00,Shopping,18.09,New clothes,Happy 😊
+2026-02-19 00:00:00,Bills,1471.57,Rent,Sad 😔
+2026-02-21 00:00:00,Shopping,183.99,Hobby supplies,Happy 😊
+2026-02-22 00:00:00,Transport,284.95,Uber ride,Neutral 😐
+2026-02-22 00:00:00,Transport,254.55,Parking fee,Neutral 😐
+2026-02-22 00:00:00,Food,316.51,Lunch at office,Neutral 😐
+2026-02-24 00:00:00,Transport,177.86,Bus ticket,Neutral 😐
+2026-02-25 00:00:00,Transport,333.32,Gas refill,Neutral 😐
+2026-02-25 00:00:00,Bills,928.86,Water bill,Sad 😔
+2026-02-25 00:00:00,Shopping,204.0,Electronics,Happy 😊
+2026-02-26 00:00:00,Others,291.88,Gift for friend,Happy 😊
+2026-02-27 00:00:00,Others,125.8,Gift for friend,Happy 😊
+2026-02-28 00:00:00,Shopping,361.52,Hobby supplies,Happy 😊
+2026-03-01 00:00:00,Shopping,161.54,New clothes,Happy 😊
+2026-03-04 00:00:00,Bills,653.97,Rent,Sad 😔
+2026-03-04 00:00:00,Shopping,368.69,Amazon purchase,Happy 😊
+2026-03-04 00:00:00,Bills,764.25,Water bill,Sad 😔
+2026-03-05 00:00:00,Bills,1404.53,Internet subscription,Sad 😔
+2026-03-06 00:00:00,Bills,1014.81,Water bill,Sad 😔
+2026-03-09 00:00:00,Others,286.47,Gift for friend,Happy 😊
+2026-03-10 00:00:00,Bills,731.04,Internet subscription,Sad 😔
+2026-03-11 00:00:00,Transport,295.45,Bus ticket,Neutral 😐
+2026-03-12 00:00:00,Bills,746.41,Internet subscription,Sad 😔
+2026-03-13 00:00:00,Transport,329.29,Gas refill,Neutral 😐
+2026-03-14 00:00:00,Transport,482.29,Train pass,Neutral 😐
+2026-03-15 00:00:00,Bills,1018.39,Water bill,Sad 😔
+2026-03-17 00:00:00,Food,337.03,Coffee break,Happy 😊
+2026-03-18 00:00:00,Bills,986.17,Rent,Sad 😔
+2026-03-19 00:00:00,Bills,852.14,Internet subscription,Sad 😔
+2026-03-19 00:00:00,Bills,1010.03,Rent,Sad 😔
+2026-03-23 00:00:00,Bills,1254.51,Internet subscription,Sad 😔
+2026-03-23 00:00:00,Bills,1448.22,Internet subscription,Sad 😔
+2026-03-26 00:00:00,Others,451.34,Pet supplies,Happy 😊
+2026-03-27 00:00:00,Bills,957.26,Insurance,Sad 😔
+2026-03-28 00:00:00,Food,304.73,Lunch at office,Neutral 😐
+2026-03-28 00:00:00,Bills,1028.47,Insurance,Sad 😔
+2026-03-28 00:00:00,Food,470.26,Snacks,Happy 😊
+2026-03-29 00:00:00,Transport,130.01,Train pass,Neutral 😐
+2026-03-29 00:00:00,Transport,89.9,Train pass,Neutral 😐
+2026-03-30 00:00:00,Transport,114.31,Bus ticket,Neutral 😐
+2026-04-01 00:00:00,Shopping,185.17,Home decor,Happy 😊
+2026-04-02 00:00:00,Others,410.0,Medical checkup,Sad 😔
+2026-04-03 00:00:00,Others,440.75,Gift for friend,Happy 😊
+2026-04-03 00:00:00,Bills,739.51,Rent,Sad 😔
+2026-04-04 00:00:00,Food,494.9,Grocery shopping,Neutral 😐
+2026-04-04 00:00:00,Shopping,165.45,New clothes,Happy 😊
+2026-04-04 00:00:00,Food,232.28,Snacks,Happy 😊
+2026-04-05 00:00:00,Shopping,158.42,Electronics,Happy 😊
+2026-04-05 00:00:00,Transport,179.8,Bus ticket,Neutral 😐
+2026-04-05 00:00:00,Transport,48.64,Train pass,Neutral 😐
+2026-04-05,Shopping,100.0,Gift for a party,Happy 😊
